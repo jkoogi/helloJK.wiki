@@ -9,12 +9,13 @@
 * [1.1 단위 테스트를 작성하는 이유](1.1_단위_테스트를_작성하는_이유)
 * [1.2 JUnit의 기본: 첫 번째 테스트 통과](1.2_JUnit의_기본_첫_번째_테스트_통과)
  > * iloveyouboss_01/src/iloveyouboss/Scoreable.java
- > *  iloveyouboss_01/src/iloveyouboss/ScoreCollection.java
- > *  iloveyouboss_02/test/iloveyouboss/ScoreCollectionTest.java
- > *  iloveyouboss_03/test/iloveyouboss/ScoreCollectionTest.java
+ > * iloveyouboss_01/src/iloveyouboss/ScoreCollection.java
+ > * iloveyouboss_02/test/iloveyouboss/ScoreCollectionTest.java
+ > * iloveyouboss_03/test/iloveyouboss/ScoreCollectionTest.java
 * [1.3 테스트 준비, 실행, 단언](1.3_테스트_준비,_실행,_단언)
+ > * iloveyouboss_04/test/iloveyouboss/ScoreCollectionTest.java
 * [1.4 테스트가 정말로 뭔가를 테스트하는가?](1.4_테스트가_정말로_뭔가를_테스트하는가?)
- > *  iloveyouboss_04/test/iloveyouboss/ScoreCollectionTest.java
+
 * [1.5 마치며](1.5_마치며)
 
 #### 2장 JUnit 진짜로 써 보기
