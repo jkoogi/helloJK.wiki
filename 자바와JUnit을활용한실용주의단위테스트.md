@@ -24,6 +24,7 @@
  > * iloveycuboss_06/src/iIoveyouboss/Profile.java
 * [2.2 어떤 테스트를 작성할 수 있는지 결정](2.2_어떤_테스트를_작성할_수_있는지_결정)
 * [2.3 단일 경로 커버](2.3_단일_경로_커버)
+ > * iloveyouboss_06/test/iloveyouboss/ProfileTesljava
 * [2.4 두 번째 테스트 만들기](2.4_두_번째_테스트_만들기)
 * [2.5 @Before 메서드로 테스트 초기화](2.5_@Before_메서드로_테스트_초기화)
 * [2.6 이제 어떤가?](2.6_이제_어떤가?)
