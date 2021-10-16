@@ -1,3 +1,5 @@
+git : [ransomwareFix](https://github.com/jkoogi/helloJK/tree/master/ransomwareFix)
+
 QNAP NAS 사용중에 렌섬웨어에 걸렸다.
 
 QNAP에서 감염파일 복구 가이드를 제공했다. 
