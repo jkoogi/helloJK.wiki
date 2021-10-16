@@ -8,4 +8,4 @@ Welcome to the helloJK wiki!
 
 ## 프로젝트
 
-[RansomwareFix](QNAP 렌섬웨어 복구파일 병합 프로그램)
+[QNAP 렌섬웨어 복구파일 병합 프로그램](RansomwareFix)
