@@ -1,4 +1,4 @@
-git : [ransomwareFix](https://github.com/jkoogi/helloJK/tree/master/ransomwareFix)
+Git : [ransomwareFix](https://github.com/jkoogi/helloJK/tree/master/ransomwareFix)
 
 QNAP NAS 사용중에 렌섬웨어에 걸렸다.
 
